@@ -2,7 +2,12 @@
 
 Repositório criado para armazenar as listas de exercícios da disciplina **Tópicos Especiais em Informática**.
 
-## 👨‍🏫 Professor: Alexandre garcia @romefeller ##
+---
+
+
+## 👨‍🏫 Professor ##
+
+Alexandre garcia @romefeller
 
 ---
 
@@ -14,6 +19,6 @@ Repositório criado para armazenar as listas de exercícios da disciplina **Tóp
 ---
 
 
-## ✍️ Autor ##
+## ✍️ Aluna ##
 
-Aluno: Renata Souza de Paula @rehffv
+Renata Souza de Paula @rehffv
